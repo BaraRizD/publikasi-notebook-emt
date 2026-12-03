@@ -1,17 +1,33 @@
 # Euler Math Toolbox (EMT) Notebooks
 
-Repositori ini berisi kumpulan notebook **Euler Math Toolbox (`.en`)** yang disusun untuk eksplorasi matematika secara numerik maupun simbolik (terintegrasi dengan Maxima), lengkap dengan visualisasi 2D/3D serta penyelesaian latihan.
+Repositori ini berisi kumpulan notebook **Euler Math Toolbox (EMT)** berbahasa Indonesia yang disusun sebagai catatan belajar, dokumentasi teknis, dan latihan komputasi matematis—menggabungkan perhitungan numerik, manipulasi simbolik (melalui **Maxima**), format notasi **LaTeX**, serta visualisasi grafik.
 
-## Isi & Topik Utama
-- **Geometri Bidang & Analitik:** titik, garis, lingkaran, garis sumbu, garis bagi sudut, lingkaran luar & dalam, serta garis Euler dan parabola.
-- **Geometri Simbolik & Optimasi:** penurunan rumus (seperti rumus Heron), analisis tempat kedudukan titik, jarak minimal, hingga visualisasi lanjutan.
-- **Trigonometri Rasional & Geometri Bola:** eksplorasi *quadrance*, *spread*, serta perhitungan koordinat dan jarak pada permukaan bola.
-- **Catatan Ekosistem & Latihan:** dokumentasi perbandingan perangkat lunak matematika serta pembahasan soal/latihan terstruktur.
+## Isi Notebook
 
-## Cara Menggunakan
-1. Pastikan **Euler Math Toolbox** sudah terpasang di perangkat kamu.
-2. *Clone* atau unduh repositori ini.
-3. Buka file `.en` langsung melalui Euler Math Toolbox dan jalankan blok perintah secara berurutan.
+1. **Perangkat Lunak Matematika & Pendidikan Matematika**
+   - Pemetaan dan ulasan perangkat lunak matematika berdasarkan lisensi (*Commercial*, *Shareware*, *Freeware*, dan *Open Source*) beserta bidang kajiannya (CAS, analisis numerik, statistika, geometri, optimisasi, hingga visualisasi).
+   - Ilustrasi komputasi matriks, plot fungsi, dan perbandingan distribusi kategori lisensi di EMT.
+
+2. **Perhitungan Aljabar & Bahasa Matriks**
+   - Sintaks dasar, tipe data (real, string, boolean), format keluaran, ekspresi, dan definisi fungsi (`:=`, `&=`, `&&=`).
+   - Komputasi simbolik & pertidaksamaan dengan Maxima, operasi matriks, vektorisasi, pengurutan, aljabar linear, serta contoh aplikasi (seperti perhitungan suku bunga).
+
+3. **Visualisasi Grafik 2D**
+   - Penggunaan `plot2d()`, pengaturan rentang, aspek, gaya garis/grid, legenda/label, serta plot interaktif dan *slider*.
+   - Grafik fungsi parametrik, bilangan kompleks, fungsi implisit, plot statistika, dan skala logaritmik.
+
+4. **Visualisasi Plot 3D & POV-Ray**
+   - Grafik fungsi dua variabel, plot kontur, plot implisit 3D, permukaan benda putar, animasi, dan mode *anaglyph*.
+   - *Ray tracing* dan pemodelan objek 3D menggunakan antarmuka **POV-Ray**.
+
+5. **Kalkulus dengan EMT**
+   - Definisi dan komposisi fungsi, perhitungan limit (termasuk limit sepihak dan di tak hingga), serta turunan melalui definisi limit, `diff()`, `diffc()`, dan langkah simbolik.
+   - Integral tak tentu dan tentu (simbolik maupun hampiran numerik), luas daerah antar kurva, panjang kurva, serta kurvatur/kelengkungan kurva.
+
+## Prasyarat & Penggunaan
+- **Euler Math Toolbox (EMT)** terinstal di komputer (beserta integrasi **Maxima** untuk fitur simbolik).
+- Instalasi **LaTeX** (misalnya MiKTeX/TeX Live) dianjurkan agar tampilan keluaran simbolik/rumus LaTeX di dalam notebook tampil optimal.
+- Instalasi **POV-Ray** diperlukan jika ingin menjalankan ulang bagian *rendering* 3D fotorealistik.
 
 ## Catatan
-Beberapa bagian pada notebook menyertakan terjemahan komentar, catatan tambahan, dan jawaban latihan sebagai dokumentasi belajar.
+Repositori ini disusun untuk keperluan pembelajaran dan dokumentasi akademik. Jika menemukan perbaikan sintaks atau ingin berdiskusi mengenai isi notebook, silakan buka *issue* atau *pull request*.
