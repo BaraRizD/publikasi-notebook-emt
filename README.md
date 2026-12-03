@@ -45,5 +45,3 @@ Repositori ini berisi kumpulan notebook **Euler Math Toolbox (EMT)** berbahasa I
 - Instalasi **LaTeX** (misalnya MiKTeX/TeX Live) dianjurkan agar tampilan keluaran simbolik/rumus LaTeX di dalam notebook tampil optimal.
 - Instalasi **POV-Ray** diperlukan jika ingin menjalankan ulang bagian *rendering* 3D fotorealistik.
 
-## Catatan
-Repositori ini disusun untuk keperluan pembelajaran dan dokumentasi akademik. Jika menemukan perbaikan sintaks atau ingin berdiskusi mengenai isi notebook, silakan buka *issue* atau *pull request*.
