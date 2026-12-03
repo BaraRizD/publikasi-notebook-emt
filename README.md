@@ -1,4 +1,4 @@
-# Euler Math Toolbox (EMT) Notebooks
+## Repositori Tugas Akhir Bara Rizky Dwiyanto untuk Mata Kuliah Aplikasi Komputer (bararizkiyulianto@gmail.com, bararizky.2025@student.uny.ac.id)
 
 Repositori ini berisi kumpulan notebook **Euler Math Toolbox (EMT)** berbahasa Indonesia yang disusun sebagai catatan belajar, dokumentasi teknis, dan latihan komputasi matematis—menggabungkan perhitungan numerik, manipulasi simbolik (melalui **Maxima**), format notasi **LaTeX**, serta visualisasi grafik.
 
